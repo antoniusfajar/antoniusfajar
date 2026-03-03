@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**antoniusfajar/antoniusfajar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Antonius Fajar Hermawan focusing on Fullstack Developer 💻
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🔭 Currently building web-based systems  
+- 🌱 Learning and improving every day  
+- 💡 Passionate about backend logic & clean UI  
+- 🎯 Focused on scalable and efficient solutions  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- 💻 Backend: PHP, CodeIgniter , react native
+- 🎨 Frontend: HTML, CSS, Bootstrap, JavaScript  
+- 🗄 Database: MySQL / MariaDB  
+
+### 📫 Connect with Me
+- 📧 Email: fajargondol@gmail.com
+- 🌐 LinkedIn: linkedin.com/in/antonius-fajar-hermawan-a39197199
+
+⭐ “ Code + Coffe = Deploy ”
